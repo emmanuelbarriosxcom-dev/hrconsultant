@@ -9,7 +9,7 @@
 :root{--navy:#0B1F2E;--teal:#0F2E2B;--lime:#D7FF3F;--cyan:#2EE6F5;--purple:#9B5CFF;--neutral:#E8F4F3;--bg:#F2F7F6;--muted:#59716F;--line:#D9E5E3;--soft:#EAF2F0;--surface:#184742;--own:#16a37f;--neg:#e5484d;--pos:#2f7fd8;--rev:#e6a100;--neu:#9fb3b0}
 *{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--navy);font:16px/1.5 CuboArial,Arial,sans-serif;overflow-x:clip}
 h1,h2,h3,p{margin:0}.eyebrow{font:15px/1.2 CuboDIN,Arial,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}section{padding:46px 0 10px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}section{padding:46px 0 10px;scroll-margin-top:56px}
 h2{font-size:clamp(24px,3vw,32px);line-height:1.15;letter-spacing:-.4px;margin:6px 0 8px}.lead{color:var(--muted);max-width:760px}
 .card{background:#fff;border:1px solid var(--line);border-radius:21px;padding:22px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -24,21 +24,28 @@ h2{font-size:clamp(24px,3vw,32px);line-height:1.15;letter-spacing:-.4px;margin:6
 .ba div{background:var(--surface);border-radius:19px;padding:18px}.ba p{color:var(--neutral);font-size:13px}
 .ba .n{display:flex;align-items:baseline;gap:10px;margin:10px 0 4px;font:40px/1 CuboDIN,Arial,sans-serif}.ba .n s{text-decoration:none;color:#7fa39d;font-size:26px}.ba .n b{color:var(--lime);font-weight:700}.ba .n i{font-style:normal;color:#7fa39d;font-size:22px}
 nav.jump{position:sticky;top:0;z-index:5;background:rgba(242,247,246,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}nav.jump .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
-nav.jump a{flex:none;text-decoration:none;color:var(--teal);font-weight:700;font-size:13px;padding:8px 14px;border-radius:22px;background:#fff;border:1px solid var(--line)}nav.jump a:hover{background:var(--teal);color:#fff}
+nav.jump a{flex:none;text-decoration:none;color:var(--teal);font-weight:700;font-size:13px;padding:8px 14px;border-radius:22px;background:#fff;border:1px solid var(--line)}nav.jump a:hover{background:var(--teal);color:#fff}nav.jump a.ar{background:var(--lime);border-color:var(--lime);color:var(--navy)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}@media(max-width:760px){.two{grid-template-columns:1fr}}
+.two a{display:grid;gap:4px;text-decoration:none;color:#fff;border:1px solid #27414A;border-radius:19px;padding:16px 18px;background:#102a3b}.two a:hover{border-color:var(--lime)}.two b{font-size:21px}.two span:not(.eyebrow){color:var(--neutral);font-size:14px}.two i{font-style:normal;color:var(--lime);font-weight:700;font-size:14px}
 </style>
 <header class="hero"><div class="wrap">
- <div class="client"><span class="chip l">HR Consultant México</span><span class="chip">hrconsultant.mx + 5 sedes</span><span class="chip">16 nov – 14 dic 2026</span></div>
- <p class="eyebrow" style="margin-top:22px">Reporte del mes · Reputación en Google</p>
+ <div class="client"><span class="chip l">HR Consultant México</span><span class="chip l">American Recruiters México</span><span class="chip">Reporte al 14 dic 2026</span></div>
+ <p class="eyebrow" style="margin-top:22px">Reporte del mes · HR Consultant · Reputación en Google</p>
  <h1>Cómo estábamos y cómo estamos: <em>más resultados propios arriba y menos negativos en el Top 3</em></h1>
  <p class="sub">El objetivo es que, cuando alguien busque a HR Consultant, vea primero páginas confiables de la empresa y no críticas. Aquí está el antes (20 nov) y el ahora (11 dic), y todo lo que se hizo.</p>
- <div class="ba">
+ <p class="eyebrow" style="margin-top:26px;color:var(--neutral)">HR Consultant · 20 nov → 11 dic</p>
+ <div class="ba" style="margin-top:10px">
   <div><p>Negativos en el Top 3</p><p class="n"><s>10</s><i>→</i><b>8</b></p><p>7 búsquedas clave, computadora</p></div>
   <div><p>Resultados propios en el Top 9</p><p class="n"><s>21</s><i>→</i><b>25</b></p><p>Sitio principal y sedes</p></div>
   <div><p>Notas favorables visibles</p><p class="n"><s>3</s><i>→</i><b>6</b></p><p>Expansión, AM, El Imparcial…</p></div>
   <div><p>Páginas nuevas publicadas</p><p class="n"><s>0</s><i>→</i><b>17</b></p><p>Y más de 60 páginas mejoradas</p></div>
  </div>
+ <div class="two">
+  <a href="#google"><span class="eyebrow">Cliente 1 · secciones 01 a 06</span><b>HR Consultant</b><span>Limpiar los resultados negativos de Google · 16 nov – 14 dic</span><i>Ver →</i></a>
+  <a href="#ar"><span class="eyebrow">Cliente 2 · sección 07</span><b>American Recruiters</b><span>Sitio web nuevo, construido con base SEO · oct – nov</span><i>Ver →</i></a>
+ </div>
 </div></header>
-<nav class="jump"><div class="wrap"><a href="#google">Antes y ahora en Google</a><a href="#negativos">Cada negativo</a><a href="#hicimos">Qué se hizo</a><a href="#trafico">Visitas y contactos</a><a href="#metas">Metas</a><a href="#sigue">Qué sigue</a></div></nav>
+<nav class="jump"><div class="wrap"><a href="#google">Antes y ahora en Google</a><a href="#negativos">Cada negativo</a><a href="#hicimos">Qué se hizo</a><a href="#trafico">Visitas y contactos</a><a href="#metas">Metas</a><a href="#sigue">Qué sigue</a><a class="ar" href="#ar">American Recruiters</a></div></nav>
 
 <main>
 <style>
@@ -138,8 +145,72 @@ i.g{background:var(--teal)}i.b{background:var(--cyan)}i.a{background:var(--purpl
  </div>
  <div class="card" style="margin-top:14px"><p class="eyebrow">Necesitamos de su lado</p><ul style="margin:10px 0 0;padding-left:20px"><li>Acceso a WordPress de la sede de Irapuato.</li><li>Acceso al hosting de Querétaro (su sitio tarda horas en mostrar cambios).</li><li>Confirmar la nota favorable de Reforma para sumarla a «En medios».</li></ul></div>
 </div></section>
+
+<style>
+.arhead{background:var(--navy);color:#fff;border-radius:26px;padding:30px 26px;margin-top:10px}.arhead .eyebrow{color:var(--lime)}.arhead h2{color:#fff;font-size:clamp(26px,3.4vw,38px)}.arhead h2 em{font-style:normal;color:var(--lime)}.arhead p.sub{color:var(--neutral);max-width:780px}
+.status{display:inline-flex;gap:8px;align-items:center;margin-top:14px;background:#2a2410;color:#ffd970;border:1px solid #5c4a10;border-radius:22px;padding:7px 14px;font-size:14px;font-weight:700}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border:1px solid var(--line);border-radius:21px;overflow:hidden;background:#fff;margin-top:16px}
+.vs .h{padding:12px 16px;font:15px CuboDIN,Arial;text-transform:uppercase;letter-spacing:.04em}.vs .h.a{background:#fde8e8;color:#a52a2e}.vs .h.b{background:#e3f6ef;color:#0c6b52}
+.vs .c{padding:13px 16px;border-top:1px solid var(--soft);font-size:15px}.vs .c small{display:block;color:var(--muted);font-size:12.5px}.vs .c.a{border-right:1px solid var(--soft)}.vs .c.b{font-weight:700}
+.sem{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}@media(max-width:900px){.sem{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.sem{grid-template-columns:1fr}}.sem div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:15px;border-left:7px solid}.sem b{display:block;font-size:15px;margin:6px 0 4px}.sem p{font-size:13.5px;color:var(--muted)}
+.sem .ok{border-left-color:var(--own)}.sem .wa{border-left-color:var(--rev)}.sem .no{border-left-color:var(--neu)}
+.sem .badge{display:inline-block}.sem .ok .badge{background:#d6f3e9;color:#0c6b52}.sem .wa .badge{background:#fff1c7;color:#7a5600}.sem .no .badge{background:var(--soft);color:var(--muted)}
+</style>
+<section id="ar"><div class="wrap">
+ <div class="arhead">
+  <p class="eyebrow">07 · American Recruiters México</p>
+  <h2>De un sitio sin base SEO a <em>un sitio nuevo listo para lanzar</em></h2>
+  <p class="sub">Se construyó desde cero un sitio pensado para que las empresas que buscan headhunting o reclutamiento encuentren a American Recruiters y pidan contacto. El trabajo se hizo en octubre y noviembre, en una copia de desarrollo.</p>
+  <p class="status">● Aún no está publicado: falta la revisión final y la migración</p>
+ </div>
+
+ <h3 style="margin:26px 0 0;font-size:20px">Cómo estaba y cómo quedó</h3>
+ <div class="vs">
+  <div class="h a">Sitio anterior · auditoría del 9 oct</div><div class="h b">Sitio nuevo · en desarrollo</div>
+  <div class="c a">18 de 21 páginas sin título principal (H1)</div><div class="c b">Cada página con su título principal y estructura clara</div>
+  <div class="c a">21 de 21 páginas sin descripción para Google</div><div class="c b">Descripción propia para cada página</div>
+  <div class="c a">El logo llevaba a una página de error (404)</div><div class="c b">Navegación corregida y revisada</div>
+  <div class="c a">12 búsquedas posicionadas, casi todas con el nombre de la marca</div><div class="c b">Plan de 189 búsquedas en 18 grupos, 30 prioritarias<small>Para atraer a empresas que aún no conocen la marca</small></div>
+  <div class="c a">Velocidad en celular: 48 de 100 (Lighthouse)</div><div class="c b">Carga rápida y estable en pruebas de desarrollo<small>Inicio en 1.8 s en laboratorio. Se medirá de nuevo con el sitio publicado.</small></div>
+  <div class="c a">Blog con 11 artículos antiguos</div><div class="c b">17 artículos en 4 categorías<small>11 recuperados del sitio anterior y 6 nuevos para empresas</small></div>
+ </div>
+
+ <div class="counters" style="margin-top:22px">
+  <div><b>189</b><span>búsquedas investigadas (de 1,712)</span></div>
+  <div><b>10</b><span>competidores analizados</span></div>
+  <div><b>17</b><span>artículos listos en el blog</span></div>
+  <div><b>39</b><span>direcciones protegidas para no perder posiciones al cambiar de sitio</span></div>
+ </div>
+
+ <h3 style="margin:22px 0 12px;font-size:20px">Qué se hizo, paso a paso</h3>
+ <div class="tl"><div class="step"><span class="when">2 oct</span><b>Arranque</b><p>Se definió un sitio para empresas, con base SEO y recuperación del blog.</p></div><div class="step"><span class="when">9 oct</span><b>Investigación</b><p>Auditoría del sitio anterior, 189 búsquedas y 10 competidores.</p></div><div class="step"><span class="when">15–17 oct</span><b>Arquitectura y diseño</b><p>Mapa del sitio y diseño «Ejecutivo Editorial».</p></div><div class="step"><span class="when">23–25 oct</span><b>Diseño final</b><p>Versión 2.1 aplicada a WordPress y plan de migración.</p></div><div class="step"><span class="when">26 oct</span><b>Contenido y pruebas</b><p>17 artículos, revisiones de texto, SEO y funcionamiento.</p></div><div class="step"><span class="when">2 nov</span><b>Nueva identidad</b><p>Logo, colores y fotos oficiales; 70 revisiones visuales aprobadas.</p></div><div class="step"><span class="when">6 nov</span><b>Editor de textos</b><p>Entregado a los dueños para revisar sin tocar el sitio.</p></div><div class="step"><span class="when">15 nov</span><b>Plan de lanzamiento</b><p>Siguiente paso: publicar y medir.</p></div></div>
+
+ <h3 style="margin:26px 0 0;font-size:20px">Dónde estamos hoy</h3>
+ <div class="sem">
+  <div class="ok"><span class="badge">Listo</span><b>Sitio nuevo</b><p>Diseño, páginas de servicios, dos caminos (empresas y candidatos), blog y nueva identidad, revisado en celular, tablet y computadora.</p></div>
+  <div class="ok"><span class="badge">Entregado</span><b>Editor de textos</b><p>Herramienta para que los dueños revisen y propongan cambios sin entrar a WordPress.</p></div>
+  <div class="wa"><span class="badge">Pendiente</span><b>Revisión de los dueños</b><p>Aún no recibimos los textos revisados.</p></div>
+  <div class="wa"><span class="badge">Preparada</span><b>Cambio al sitio nuevo</b><p>Plan y pruebas listos; falta confirmar el dominio final y dar el visto bueno.</p></div>
+  <div class="wa"><span class="badge">Pendiente</span><b>Formularios y correo</b><p>Cerrados hasta probar que los mensajes llegan y validar el aviso de privacidad.</p></div>
+  <div class="no"><span class="badge">Sin medir</span><b>Visitas y contactos</b><p>Search Console y Analytics aún no están conectados. No hay cifras de tráfico todavía: no es cero, es que no se mide.</p></div>
+ </div>
+
+ <div class="next" style="margin-top:16px">
+  <div class="card"><p class="eyebrow">Qué sigue</p><ul>
+   <li>Cerrar la revisión de textos y los 4 detalles técnicos abiertos.</li>
+   <li>Lanzar el sitio con el plan de cambio de dominio, sin perder lo ya ganado.</li>
+   <li>Conectar Search Console, Analytics y Tag Manager desde el primer día.</li>
+   <li>Primer mes: revisar qué búsquedas llegan a Headhunting y Reclutamiento y ajustar.</li></ul></div>
+  <div class="card dark"><p class="eyebrow">Necesitamos de su lado</p><ul>
+   <li>Devolver la revisión de textos hecha con el editor.</li>
+   <li>Confirmar el dominio final (.com.mx o .mx).</li>
+   <li>Confirmar servicios, Fast Placement y quién recibe los formularios.</li>
+   <li>Acceso a Search Console, Tag Manager y Analytics existentes.</li></ul>
+   <p style="margin-top:12px;color:#9fbab5;font-size:13px">Las metas de tráfico y contactos se fijarán con el primer mes de datos reales.</p></div>
+ </div>
+</div></section>
 </main>
-<footer style="margin-top:40px;background:var(--navy);color:#9fbab5;font-size:13px;padding:22px 0"><div class="wrap">Fuentes: fotos semanales de Google México (20 nov y 11 dic 2026, computadora), Google Search Console y Google Analytics 4 de hrconsultant.mx, y bitácora del proyecto. «Por revisar» = resultado sin tono confirmado.</div></footer>
+<footer style="margin-top:40px;background:var(--navy);color:#9fbab5;font-size:13px;padding:22px 0"><div class="wrap">Fuentes: fotos semanales de Google México (20 nov y 11 dic 2026, computadora), Google Search Console y Google Analytics 4 de hrconsultant.mx, y bitácora del proyecto. «Por revisar» = resultado sin tono confirmado. American Recruiters: auditoría SEO y estudio de Semrush del 9 oct 2026, informes de desarrollo y control de calidad (oct–nov 2026); las cifras del sitio nuevo son de la copia de desarrollo, no del sitio público.</div></footer>
 
 <script>
 {
